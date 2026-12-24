@@ -1,0 +1,100 @@
+# Russian translations for PACKAGE package.
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+#  <eliza.pevts721@yandex.ru>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: TXTSTATS 0.0.1\n"
+"Report-Msgid-Bugs-To: eliza.pevts721@yandex.ru\n"
+"POT-Creation-Date: 2026-12-22 23:31+0300\n"
+"PO-Revision-Date: 2026-12-22 23:36+0300\n"
+"Last-Translator:  <eliza.pevts721@yandex.ru>\n"
+"Language-Team: Russian <gnu@d07.ru>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: txtstats.c:35
+msgid "Give this help list"
+msgstr "Показать эту справку"
+
+#: txtstats.c:37
+msgid "Give a short usage message"
+msgstr "Показать короткую справку по использованию"
+
+#: txtstats.c:39
+msgid "Print program version"
+msgstr "Показать версию программы"
+
+#: txtstats.c:41
+#, c-format
+msgid "Report bugs to %s.\n"
+msgstr "Сообщайте об ошибках на %s.\n"
+
+#: txtstats.c:51
+msgid "Count only lines"
+msgstr "Считает только количество строк"
+
+#: txtstats.c:52
+msgid "Count only words"
+msgstr "Считает только количество слов"
+
+#: txtstats.c:53
+msgid "Count only characters"
+msgstr "Считает только количество символов"
+
+#: txtstats.c:54
+msgid "Count only average len of lines"
+msgstr "Считает только среднюю длину строк"
+
+#: txtstats.c:55
+msgid "Count only average len of words"
+msgstr "Считает только среднюю длину слов"
+
+#: txtstats.c:60
+msgid "Text statistics: how many lines, chars, words"
+msgstr "Статистика текста: как много строк, символов и слов"
+
+#: txtstats.c:69
+#, c-format
+msgid "Enter filename: "
+msgstr "Введи имя файла: "
+
+#: txtstats.c:71
+#, c-format
+msgid "Error: failed to read filename\n"
+msgstr "Ошибка: не смог прочитать имя файла\n"
+
+#: txtstats.c:81 txtstats.c:89 txtstats.c:97 txtstats.c:105 txtstats.c:113
+#, c-format
+msgid "Error: file didn't open. Maybe this file doesn't exist\n"
+msgstr "Ошибка: файл не открылся. Может быть этот файл не существует\n"
+
+#: txtstats.c:84
+#, c-format
+msgid "Lines in text: %d\n"
+msgstr "Строк в тексте: %d\n"
+
+#: txtstats.c:92
+#, c-format
+msgid "Words in text: %d\n"
+msgstr "Слов в тексте: %d\n"
+
+#: txtstats.c:100
+#, c-format
+msgid "Chars in text: %d\n"
+msgstr "Символов в тексте: %d\n"
+
+#: txtstats.c:108
+#, c-format
+msgid "Average len of lines in text: %f\n"
+msgstr "Средняя длина строк в файле: %f\n"
+
+#: txtstats.c:116
+#, c-format
+msgid "Average len of words in text: %f\n"
+msgstr "Средняя длина слов в тексте: %f\n"
