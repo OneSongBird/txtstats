@@ -4,7 +4,7 @@ Release:        alt1
 Group:          Other
 License:        MIT
 URL:            https://uneex.org/LecturesCMC/LinuxApplicationDevelopment2026/12_InstallPackaging
-Source:         %name-%version.tar.gz
+Source:         %name-%version.tar
 Summary:        Package txtstats
 
 BuildRequires: doxygen autoconf automake autoconf-archive graphviz fonts-ttf-freefont libtool libcheck-devel
@@ -52,5 +52,5 @@ Development files for libtxtstats
 %_includedir/libtxtstats.h
 
 %changelog
-* Thu Dec 24 2026 Pevtsova Elizaveta <eliza.pevts721@yandex.ru> - 0.0.1-alt1
+* Thu Dec 24 2026 Pevtsova Elizaveta <eliza.pevts721@yandex.ru> 0.0.1-alt1
 - Initial package
